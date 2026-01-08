@@ -1,0 +1,14 @@
+{
+    "context": {
+        "fileName": ["/CLAUDE.md"]
+    },
+    "mcpServers": {
+        "ts-agent": {
+            "command": "tsx",
+            "args": ["index.ts"],
+            "env": {},
+            "timeout": 30000,
+            "trust": true
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "permissions": {
+        "allow": []
+    },
+    "mcpServers": {
+        "ts-agent": {
+            "type": "stdio",
+            "command": "tsx",
+            "args": ["index.ts"],
+            "env": {}
+        }
+    }
+}
